@@ -207,6 +207,10 @@ The implementation includes:
 ### ARPIS 6
 ![ARPIS Screenshot 6](assets/screenshots/ARPIS%206.png)
 
+## ARPIS Architecture Diagram
+
+![ARPIS System Architecture](assets/diagrams/arpis-architecture.png)
+
 ## System Architecture
 
 The following diagram illustrates the main application workflow.

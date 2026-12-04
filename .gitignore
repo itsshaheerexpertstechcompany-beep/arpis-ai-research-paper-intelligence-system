@@ -1,0 +1,41 @@
+﻿# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local research data
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.index
+*.pdf
+
+# Logs
+logs/
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.backup
+*_backup.py
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

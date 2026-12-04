@@ -187,6 +187,25 @@ The implementation includes:
 - Fallback to valid saved generations.
 
 ---
+## Application Screenshots
+
+### ARPIS 1
+![ARPIS Screenshot 1](assets/screenshots/ARPIS%201.png)
+
+### ARPIS 2
+![ARPIS Screenshot 2](assets/screenshots/ARPIS%202.png)
+
+### ARPIS 3
+![ARPIS Screenshot 3](assets/screenshots/ARPIS%203.png)
+
+### ARPIS 4
+![ARPIS Screenshot 4](assets/screenshots/ARPIS%204.png)
+
+### ARPIS 5
+![ARPIS Screenshot 5](assets/screenshots/ARPIS%205.png)
+
+### ARPIS 6
+![ARPIS Screenshot 6](assets/screenshots/ARPIS%206.png)
 
 ## System Architecture
 
